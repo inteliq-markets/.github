@@ -25,4 +25,4 @@ The AI never moves funds or signs a transaction on its own. Prices are calculate
 
 ### Links
 
-[Website](https://inteliqmarkets.com) · [Live app](https://inteliqmarkets.com/app) · [Docs](https://inteliqmarkets.com/docs) · [Website source](https://github.com/IntelIQ-Team/INTELIQ)
+[Website](https://inteliqmarkets.com) · [Live app](https://inteliqmarkets.com/app) · [Docs](https://inteliqmarkets.com/docs) · [Website source](https://github.com/inteliq-markets/INTELIQ)
