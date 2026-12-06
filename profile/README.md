@@ -1,6 +1,6 @@
 ## INTELIQ
 
-**A self-learning intelligence for smarter market making**, on Montra (Elysium).
+**A self-learning intelligence for smarter market making.**
 
 INTELIQ is an autonomous, AI-powered market maker. It studies liquidity, price moves, buying and selling pressure and its own trades, and uses what it learns to make better decisions over time. It makes tokens easier to trade: steadier liquidity, tighter spreads, no fake volume.
 
@@ -17,7 +17,7 @@ Everything the agent does is public, as it happens: every decision and why, ever
 | ✅ | **Built and tested**: the decision loop, the risk limits and the simulator | Done |
 | 🟢 | **Training on our own token**: learning from every move, in public | We are here |
 | ⏭️ | **Live on our own token**: real trades, small and capped at first, with people watching | Next |
-| 🔜 | **Open to other developers**: a version for creators on Montra to run on their own tokens | Coming soon |
+| 🔜 | **Open to other developers**: a version for other creators to run on their own tokens | Coming soon |
 
 ### Safety first
 
